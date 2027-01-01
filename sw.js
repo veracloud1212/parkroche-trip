@@ -1,4 +1,4 @@
-const CACHE = "parkroche-v4";
+const CACHE = "parkroche-v5";
 const FILES = ["./", "manifest.webmanifest", "icon-180.png", "icon-512.png"];
 
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())));
